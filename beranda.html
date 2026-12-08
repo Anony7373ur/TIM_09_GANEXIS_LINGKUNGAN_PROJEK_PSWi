@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,23 +9,99 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/Ganexis.jpg">
 </head>
+
 <body>
     <header>
         <img class="logo" src="images/Ganexis.jpg" alt="logo web" height="130px">
         <h1 class="judul">GANEXTOBA</h1>
         <nav aria-label="Navigasi utama">
-        <a href="beranda.html" class="navi" aria-current="page">Beranda</a>
-        <a href="sejarah.html" class="navi">Sejarah Toba</a>
-        <a href="budaya.html" class="navi">Budaya Toba</a>
-        <a href="berita.html" class="navi">Berita Toba</a>
-        <a href="wisata.html" class="navi">Tempat wisata Toba</a>
-        <a href="kontak.html" class="navi">Kontak</a>
-        <a href="formulir.html" class="navi-2">Gabung melestarikan toba</a>
+            <a href="beranda.html" class="navi" aria-current="page">Beranda</a>
+            <a href="sejarah.html" class="navi">Sejarah Toba</a>
+            <a href="budaya.html" class="navi">Budaya Toba</a>
+            <a href="berita.html" class="navi">Berita Toba</a>
+            <a href="wisata.html" class="navi">Tempat wisata Toba</a>
+            <a href="kontak.html" class="navi">Kontak</a>
+            <a href="formulir.html" class="navi-2">Gabung melestarikan toba</a>
         </nav>
     </header>
+
     <main>
-        <h2>Ini beranda</h2>
+        <!-- Blok 1: Kiri (Text + 2 Tombol), Kanan (Gambar) -->
+        <section class="wf-hero">
+            <div class="wf-hero-left">
+                <div class="wf-text">
+                    <h2>Menjaga Keindahan & Kelestarian Danau Toba</h2>
+                    <p>Pusat informasi sejarah, budaya, wisata, berita lingkungan, serta ajakan aksi nyata untuk merawat
+                        kawasan Danau Toba dan sekitarnya.</p>
+                </div>
+                <div class="wf-hero-actions">
+                    <a href="formulir.html" class="wf-btn">Gabung Aksi</a>
+                    <a href="wisata.html" class="wf-btn">Tempat Wisata</a>
+                </div>
+            </div>
+            <div class="wf-hero-right">
+                <img src="images/Danau toba.png" width="200" height="200" alt="Pemandangan Danau Toba">
+            </div>
+        </section>
+
+        <!-- Blok 2: Kiri (Text), Kanan (Gambar) -->
+        <section class="wf-row-split">
+            <div class="wf-split-text">
+                <h2>Sejarah & Keunikan Kawasan Toba</h2>
+                <p>Danau Toba memiliki latar belakang geologi dan kisah sejarah yang khas, sekaligus menghadapi
+                    tantangan lingkungan seperti penurunan muka air dan pencemaran yang perlu dipahami bersama.</p>
+            </div>
+            <div class="wf-split-media">
+                <img src="images/Danau toba.png" width="200" height="200" alt="Sejarah dan Lingkungan Danau Toba">
+            </div>
+        </section>
+
+        <!-- Blok 3: Tiga Card Sejajar -->
+        <section class="wf-cards">
+            <article class="wf-card">
+            <img src="images/Danau toba.png" width="200" height="200" alt="Berita Lingkungan Toba">
+                <h3>Berita Toba</h3>
+                <p>Informasi terkini seputar kondisi lingkungan, kebersihan pesisir, dan kegiatan di sekitar Danau Toba.
+                </p>
+            </article>
+
+            <article class="wf-card">
+            <img src="images/Danau toba.png" width="200" height="200" alt="Isu Penurunan Muka Air dan Pencemaran">
+                <h3>Kondisi Lingkungan</h3>
+                <p>Sorotan mengenai penurunan muka air, pencemaran, serta langkah perlindungan ekosistem danau.</p>
+            </article>
+
+            <article class="wf-card">
+                <img src="images/Danau toba.png" width="200" height="200" alt="Rekomendasi Tempat Wisata Toba">
+                <h3>Wisata & Budaya</h3>
+                <p>Rekomendasi destinasi wisata dan kekayaan budaya sekitar Toba yang tetap perlu dijaga kelestariannya.
+                </p>
+            </article>
+        </section>
+
+        <!-- Blok 4: Kiri (Gambar), Kanan (Text + Tombol Daftar) -->
+        <section class="wf-row-reverse">
+            <div class="wf-reverse-media">
+                <img src="images/Danau toba.png" width="200" height="200" alt="Aksi Membersihkan Lingkungan Toba">
+            </div>
+            <div class="wf-reverse-body">
+                <div class="wf-text">
+                    <h2>Aksi Bersih Lingkungan Sekitar Toba</h2>
+                    <p>Ikut ambil bagian dalam kegiatan membersihkan lingkungan dan menjaga keasrian kawasan Toba
+                        bersama relawan lainnya.</p>
+                </div>
+                <div class="wf-daftar-wrap">
+                    <a href="formulir.html" class="wf-btn-daftar">daftar</a>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <footer class="wf-footer">
+        <p>&copy; 2026 GANEXTOBA - Proyek Akhir Semester 1</p>
+    </footer>
+
     <script src="js/jscript.js" defer></script>
 </body>
+
 </html>
